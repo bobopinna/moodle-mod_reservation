@@ -2,6 +2,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+### Fixed
+- Installing on Moodle 5.3, which refuses plugins that declare FEATURE_GROUPMEMBERSONLY
 
 ### [4.2.1] - 2024-02-15
 ### Fixed
